@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>CPK 2 AANG& & LENDRA</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">Polinom Lagrange Aang & Lendra</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#pengenalan">Pengenalan</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contoh-soal">Contoh Soal</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#kalkulator">Kalkulator</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <h1 class="mx-auto my-0 text-uppercase">Polinom Lagrange</h1>
+                        <h2 class="text-white-50 mx-auto mt-2 ">CPK 2 METODE NUMERIK</h2>
+                        <a class="btn btn-primary mt-5" href="#pengenalan">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Pengenalan -->
+        <section class="pengenalan-section text-center" id="pengenalan">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5">
+                    <!-- Kolom Kiri -->
+                    <div class="col-lg-6 d-flex justify-content-center">
+                        <div>
+                            <h2 class="text-white mb-4">Polinom Lagrange</h2>
+                            <p class="text-white-50">
+                                Adalah salah satu metode dalam analisis numerik untuk mencari sebuah polinom
+                                yang melewati sekumpulan titik data tertentu. Polinom ini digunakan untuk mendekati atau memperkirakan
+                                nilai fungsi di antara titik-titik yang diketahui.
+                            </p>
+                            <img class="img-fluid w-75 mt-3" src="assets/img/grafikSimbol.png" alt="..." />
+                        </div>
+                    </div>
+                    <!-- Kolom Tengah -->
+                    <div class="col-lg-6 d-flex justify-content-center">
+                        <div>
+                            <h2 class="text-white mb-4">Rumus Polinom Lagrange :</h2>
+                            <p class="text-white-50">
+                                P(x): nilai taksiran (hasil interpolasi) pada titik X yang ingin dicari.
+                                (xi,yi): titik-titik data yang diketahui.
+                                Li(x): basis polinomial Lagrange ke-i
+                            </p>
+                            <img class="img-fluid w-50 mt-5" src="assets/img/rumus.png" alt="..." />
+                            <img class="img-fluid w-50 mt-5" src="assets/img/Li.png" alt="..." />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contoh Soal -->
+        <section class="contohSoal-section bg-light" id="contoh-soal">
+            <div class="container px-4 px-lg-5">
+                <!-- Featured Project Row-->
+                <div class="row mb-2 justify-content-center">
+                    <div class="col-lg-7" ><img class="img-fluid" src="assets/img/contohSoal.png" alt="..." /></div>
+                    <div class="col-lg-5">
+                        <div class="featured-text">
+                            <h4>Contoh Soal</h4>
+                            <p class="text-black-50">Hampiri fungsi  f(x) = cos x dengan polinom interpolasi derajat tiga di dalam selang 
+                                [0.0, 1.2]. Gunakan empat titik, x0 = 0.0, x1 = 0.4, x2 = 0.8, dan x3 = 1.2. Perkirakan nilai 
+                                p3(0.5), dan bandingkan dengan nilai sejatinya. </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb-4 mb-lg-5 justify-content-center">
+                    <div class="col-lg-7"><img class="img-fluid col-11" src="assets/img/langkah.png" alt="..." /></div>
+                    <div class="col-xl-5">
+                        <div class="featured-text">
+                            <h4>Hasil</h4>
+                            <p class="text-black-50 mb-5">Dengan menggunakan polinom interpolasi p3(x) itu kita dapat menaksir nilai fungsi di x = 0.5 
+                                sebagai berikut: </p>
+                            <div class="col-xl-12 mb-5"><img class="img-fluid" src="assets/img/langkah2.png" alt="..." /></div>
+                            <p class="text-black-50 mb-5">Dengan menggunakan polinom interpolasi p3(x) itu kita dapat menaksir nilai fungsi di x = 0.5 
+                                sebagai berikut: </p>
+                            <div class="col-xl-7 mb-5"><img class="img-fluid" src="assets/img/langkah3.png" alt="..." /></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Kalkulator-->
+        <section class="kalkulator-section" id="kalkulator">
+            <div class="container-lg mt-4">
+                <div class="row">
+                    <!-- Kolom Input -->
+                    <div class="col-md-6">
+                        <div class="card">
+                            <form id="lagrangeForm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Perhitungan Polinom Lagrange</h5>
+                                    <p class="card-text text-muted">Masukkan dataset (x dan y) yang diperlukan untuk melakukan perhitungan Polinom Lagrange di bawah ini.</p>
+
+                                    <!-- Container untuk input dataset -->
+                                    <div id="datasetContainer">
+                                        <div class="row mb-2 dataset-row">
+                                            <div class="col-auto">
+                                                <label class="form-label">X0</label>
+                                            </div>
+                                            <div class="col">
+                                                <input type="text" class="form-control x-input" placeholder="Nilai X0">
+                                            </div>
+                                            <div class="col-auto">
+                                                <label class="form-label">Y0</label>
+                                            </div>
+                                            <div class="col">
+                                                <input type="text" class="form-control y-input" placeholder="Nilai Y0">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Tombol untuk menambahkan dataset -->
+                                    <div class="d-flex gap-2 mb-3">
+                                        <button id="addDatasetButton" class="btn btn-secondary" type="button">Tambah Dataset</button>
+                                        <button id="removeDatasetButton" class="btn btn-danger" type="button">Hapus Dataset Terakhir</button>
+                                    </div>
+
+                                    <!-- Input untuk nilai x yang akan diinterpolasi -->
+                                    <div class="mb-3">
+                                        <input type="text" id="xValue" class="form-control" placeholder="Nilai x untuk interpolasi">
+                                    </div>
+
+                                    <!-- Tombol untuk menghitung -->
+                                    <button id="calculateButton" class="btn btn-primary" type="button">Hitung</button>
+                                    <button id="retryButton" class="btn btn-secondary" type="button" style="display: none;">Coba Lagi</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Hasil -->
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Hasil Perhitungan</h5>
+                                <p class="card-text text-muted">Berikut adalah hasil dari perhitungan yang dilakukan.</p>
+                                <div class="container-lg">
+                                    <div id="result" class="mt-1 mb-1" style="font-weight:bold;"></div>
+                                    <canvas id="chart" class="my-3" style="width:100%; height:290px;"></canvas> <!-- Elemen canvas untuk grafik -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Tentang Kami-->
+        <section class="contact-section bg-black" id="tentang">
+            <div id="modal" class="modal modal-sheet position-static d-block p-0 mt-md-0" tabindex="-1" role="dialog" id="modalSheet">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content rounded-4 shadow">
+                        <div class="modal-header border-bottom-0">
+                            <h1 class="modal-title fs-5">Tentang Kami</h1>
+                        </div>
+                        <div class="modal-body text-center">
+                            <div class="accordion" id="accordionExample">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                            Moch A'ang Fajar Rahman
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            <div class="card">
+                                                <img id="aangimg" src="assets/img/aang.jpg" style="width:236px; height:348px;" class="mx-auto mt-2" alt="AkhdanRN">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Moch A'ang fajar rahman</h5>
+                                                    <p class="card-text">230602042</p>
+                                                    <a href="https://github.com/aangfajar" class="btn btn-primary">Find Me Here</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                            Lendra hidayat
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            <div class="card">
+                                                <img src="assets/img/lendra.jpg"
+                                                    style="width:236px; height:348px;" class="mx-auto mt-2" alt="AkhdanRN">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Lendra hidayat</h5>
+                                                    <p class="card-text">230602076</p>
+                                                    <a href="https://github.com/lendrahidayat" class="btn btn-primary">Find Me Here</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Aang & Lendra 2025</div></footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+        <script src="js/scripts.js"></script>
+        <script src="js/interpolasi.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="js/polinomLagrange.js"></script>
+        
+    </body>
+</html>
